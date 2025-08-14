@@ -1,0 +1,202 @@
+timestamp,location,weather,mood,activity,habit_triggered
+2025-07-06T12:04:32.666282,cafe,stormy,tired,watching TV,worked overtime
+2025-07-06T17:13:32.666282,cafe,stormy,happy,scrolling social media,went for a run
+2025-07-07T04:28:32.666282,gym,sunny,anxious,working,drank water
+2025-07-07T23:01:32.666282,cafe,sunny,sad,watching TV,worked overtime
+2025-07-08T09:55:32.666282,home,stormy,calm,reading,worked overtime
+2025-07-08T10:14:32.666282,cafe,sunny,happy,reading,ate junk food
+2025-07-09T08:22:32.666282,commute,hot,sad,scrolling social media,binged Netflix
+2025-07-10T08:12:32.666282,office,cold,angry,cooking,drank water
+2025-07-10T16:01:32.666282,gym,rainy,tired,working,drank coffee
+2025-07-11T13:55:32.666282,gym,cold,sad,scrolling social media,drank coffee
+2025-07-11T22:50:32.666282,gym,rainy,anxious,gaming,meditated
+2025-07-12T16:32:32.666282,gym,stormy,happy,meeting friends,slept early
+2025-07-13T12:35:32.666282,gym,cold,tired,watching TV,called a friend
+2025-07-13T18:59:32.666282,commute,sunny,tired,scrolling social media,slept early
+2025-07-14T17:33:32.666282,office,stormy,anxious,cooking,meditated
+2025-07-15T13:58:32.666282,office,hot,tired,meeting friends,meditated
+2025-07-16T08:27:32.666282,gym,stormy,sad,watching TV,meditated
+2025-07-16T22:36:32.666282,home,cloudy,tired,reading,binged Netflix
+2025-07-17T04:25:32.666282,home,rainy,tired,reading,worked overtime
+2025-07-17T04:51:32.666282,home,sunny,happy,reading,called a friend
+2025-07-17T08:13:32.666282,cafe,cold,happy,reading,called a friend
+2025-07-17T13:52:32.666282,gym,cloudy,anxious,meeting friends,worked overtime
+2025-07-17T22:21:32.666282,commute,cold,anxious,gaming,binged Netflix
+2025-07-18T14:29:32.666282,office,cloudy,happy,working,meditated
+2025-07-18T22:07:32.666282,home,stormy,angry,gaming,skipped dinner
+2025-07-19T03:02:32.666282,gym,rainy,anxious,working,ate junk food
+2025-07-19T21:45:32.666282,office,hot,tired,cooking,meditated
+2025-07-20T14:49:32.666282,home,cold,anxious,scrolling social media,went for a run
+2025-07-20T17:19:32.666282,commute,hot,tired,gaming,drank coffee
+2025-07-21T00:55:32.666282,office,hot,sad,reading,drank water
+2025-07-21T03:59:32.666282,gym,stormy,calm,cooking,skipped dinner
+2025-07-21T16:54:32.666282,home,cold,angry,reading,worked overtime
+2025-07-22T16:27:32.666282,office,hot,sad,cooking,went for a run
+2025-07-23T08:35:32.666282,home,hot,happy,cooking,worked overtime
+2025-07-24T04:46:32.666282,home,hot,anxious,gaming,worked overtime
+2025-07-25T01:21:32.666282,office,cloudy,angry,gaming,went for a run
+2025-07-25T23:24:32.666282,gym,sunny,sad,gaming,binged Netflix
+2025-07-26T20:46:32.666282,cafe,rainy,anxious,meeting friends,drank water
+2025-07-27T16:36:32.666282,home,sunny,calm,cooking,binged Netflix
+2025-07-27T17:56:32.666282,gym,rainy,calm,watching TV,went for a run
+2025-07-28T04:38:32.666282,gym,rainy,calm,scrolling social media,worked overtime
+2025-07-28T05:11:32.666282,office,sunny,happy,watching TV,worked overtime
+2025-07-28T11:44:32.666282,commute,sunny,sad,gaming,went for a run
+2025-07-29T07:20:32.666282,cafe,stormy,sad,gaming,ate junk food
+2025-07-30T01:43:32.666282,home,cold,anxious,working,binged Netflix
+2025-07-30T05:14:32.666282,commute,cold,anxious,cooking,binged Netflix
+2025-07-30T18:39:32.666282,home,stormy,anxious,gaming,skipped dinner
+2025-07-30T22:15:32.666282,gym,cold,sad,meeting friends,called a friend
+2025-07-31T08:25:32.666282,commute,stormy,anxious,gaming,drank coffee
+2025-07-31T19:54:32.666282,commute,rainy,angry,watching TV,worked overtime
+2025-08-01T02:01:32.666282,office,cold,tired,cooking,drank water
+2025-08-01T21:26:32.666282,home,sunny,anxious,working,worked overtime
+2025-08-02T18:04:32.666282,office,sunny,calm,scrolling social media,drank water
+2025-08-02T18:25:32.666282,office,stormy,sad,watching TV,went for a run
+2025-08-03T14:43:32.666282,commute,hot,anxious,gaming,binged Netflix
+2025-08-04T11:02:32.666282,home,hot,happy,working,went for a run
+2025-08-05T07:41:32.666282,cafe,sunny,calm,working,called a friend
+2025-08-06T07:27:32.666282,commute,sunny,anxious,watching TV,slept early
+2025-08-07T03:33:32.666282,office,rainy,anxious,cooking,ate junk food
+2025-08-07T10:30:32.666282,cafe,cloudy,sad,scrolling social media,went for a run
+2025-08-07T12:11:32.666282,home,sunny,sad,scrolling social media,binged Netflix
+2025-08-07T16:18:32.666282,cafe,stormy,sad,watching TV,meditated
+2025-08-07T22:18:32.666282,gym,cold,calm,gaming,drank water
+2025-08-08T03:40:32.666282,cafe,cold,sad,scrolling social media,went for a run
+2025-08-08T18:36:32.666282,commute,sunny,tired,reading,slept early
+2025-08-09T05:14:32.666282,commute,cold,sad,gaming,went for a run
+2025-08-10T04:09:32.666282,gym,cloudy,sad,watching TV,meditated
+2025-08-10T23:58:32.666282,commute,cloudy,sad,scrolling social media,called a friend
+2025-08-11T13:54:32.666282,office,rainy,angry,meeting friends,went for a run
+2025-08-12T06:02:32.666282,home,cloudy,happy,scrolling social media,meditated
+2025-08-12T21:19:32.666282,office,hot,angry,scrolling social media,called a friend
+2025-08-12T22:33:32.666282,gym,rainy,anxious,meeting friends,ate junk food
+2025-08-13T01:35:32.666282,cafe,cold,anxious,scrolling social media,slept early
+2025-08-13T12:58:32.666282,gym,cold,tired,meeting friends,went for a run
+2025-08-13T23:55:32.666282,commute,stormy,sad,watching TV,meditated
+2025-08-14T18:04:32.666282,gym,cold,sad,working,drank coffee
+2025-08-15T17:12:32.666282,cafe,sunny,sad,meeting friends,meditated
+2025-08-15T20:01:32.666282,gym,sunny,tired,reading,went for a run
+2025-08-16T16:58:32.666282,home,cloudy,calm,gaming,binged Netflix
+2025-08-16T22:47:32.666282,gym,cloudy,anxious,scrolling social media,worked overtime
+2025-08-17T00:57:32.666282,home,cloudy,calm,working,drank water
+2025-08-17T15:01:32.666282,commute,cloudy,tired,meeting friends,skipped dinner
+2025-08-17T17:51:32.666282,gym,cold,calm,working,ate junk food
+2025-08-18T15:32:32.666282,home,hot,calm,gaming,ate junk food
+2025-08-19T07:27:32.666282,office,hot,angry,cooking,called a friend
+2025-08-20T03:04:32.666282,gym,stormy,sad,watching TV,slept early
+2025-08-20T16:06:32.666282,cafe,stormy,angry,cooking,went for a run
+2025-08-21T04:40:32.666282,commute,cloudy,calm,scrolling social media,meditated
+2025-08-21T09:03:32.666282,office,cloudy,tired,working,drank water
+2025-08-21T11:13:32.666282,office,stormy,calm,working,went for a run
+2025-08-21T21:04:32.666282,commute,cloudy,calm,reading,ate junk food
+2025-08-22T17:56:32.666282,office,sunny,calm,watching TV,worked overtime
+2025-08-23T10:17:32.666282,gym,sunny,calm,working,called a friend
+2025-08-24T03:52:32.666282,office,stormy,angry,watching TV,called a friend
+2025-08-24T19:31:32.666282,cafe,sunny,happy,gaming,meditated
+2025-08-24T22:34:32.666282,commute,cloudy,tired,meeting friends,worked overtime
+2025-08-25T05:55:32.666282,commute,hot,anxious,scrolling social media,slept early
+2025-08-25T11:33:32.666282,gym,hot,calm,watching TV,binged Netflix
+2025-08-26T03:18:32.666282,home,rainy,sad,watching TV,slept early
+2025-08-26T09:56:32.666282,home,sunny,anxious,cooking,drank water
+2025-08-27T02:05:32.666282,office,cloudy,calm,cooking,worked overtime
+2025-08-27T19:14:32.666282,cafe,rainy,anxious,meeting friends,went for a run
+2025-08-27T22:20:32.666282,cafe,sunny,anxious,scrolling social media,skipped dinner
+2025-08-28T08:38:32.666282,office,cloudy,angry,working,worked overtime
+2025-08-28T15:15:32.666282,office,rainy,angry,meeting friends,slept early
+2025-08-28T17:50:32.666282,home,hot,angry,gaming,called a friend
+2025-08-29T12:22:32.666282,gym,hot,tired,watching TV,drank water
+2025-08-29T23:14:32.666282,gym,sunny,calm,working,worked overtime
+2025-08-30T10:40:32.666282,home,cold,calm,watching TV,ate junk food
+2025-08-30T20:46:32.666282,gym,cold,tired,reading,drank coffee
+2025-08-31T09:08:32.666282,home,sunny,anxious,scrolling social media,worked overtime
+2025-08-31T11:30:32.666282,gym,cold,angry,gaming,drank water
+2025-08-31T20:09:32.666282,commute,rainy,angry,watching TV,meditated
+2025-09-01T16:13:32.666282,office,hot,angry,reading,drank coffee
+2025-09-01T16:46:32.666282,commute,sunny,anxious,gaming,called a friend
+2025-09-02T09:27:32.666282,cafe,stormy,sad,meeting friends,worked overtime
+2025-09-02T13:39:32.666282,gym,cold,sad,reading,meditated
+2025-09-02T22:51:32.666282,gym,stormy,sad,reading,slept early
+2025-09-03T06:19:32.666282,commute,stormy,tired,cooking,ate junk food
+2025-09-03T09:26:32.666282,commute,cloudy,anxious,working,skipped dinner
+2025-09-03T11:37:32.666282,commute,sunny,anxious,gaming,drank water
+2025-09-03T19:00:32.666282,cafe,cloudy,anxious,scrolling social media,binged Netflix
+2025-09-04T00:49:32.666282,cafe,stormy,angry,scrolling social media,went for a run
+2025-09-04T10:02:32.666282,home,cloudy,anxious,meeting friends,worked overtime
+2025-09-04T22:57:32.666282,home,cold,calm,gaming,drank coffee
+2025-09-05T04:31:32.666282,commute,rainy,happy,watching TV,skipped dinner
+2025-09-05T11:39:32.666282,office,cold,sad,scrolling social media,went for a run
+2025-09-06T08:26:32.666282,commute,rainy,happy,working,slept early
+2025-09-06T20:34:32.666282,office,cloudy,tired,watching TV,ate junk food
+2025-09-07T13:56:32.666282,home,rainy,calm,scrolling social media,ate junk food
+2025-09-08T08:58:32.666282,commute,cold,anxious,working,skipped dinner
+2025-09-08T12:27:32.666282,cafe,cloudy,angry,watching TV,slept early
+2025-09-08T23:39:32.666282,gym,cold,tired,working,skipped dinner
+2025-09-09T15:29:32.666282,gym,cold,calm,reading,called a friend
+2025-09-10T10:51:32.666282,home,rainy,angry,reading,skipped dinner
+2025-09-10T14:46:32.666282,gym,sunny,happy,watching TV,drank coffee
+2025-09-11T10:47:32.666282,home,stormy,anxious,cooking,drank water
+2025-09-12T08:17:32.666282,office,cold,anxious,cooking,drank coffee
+2025-09-12T15:41:32.666282,commute,cold,anxious,gaming,meditated
+2025-09-12T18:35:32.666282,cafe,hot,sad,cooking,drank water
+2025-09-13T17:01:32.666282,commute,rainy,happy,reading,slept early
+2025-09-13T19:44:32.666282,cafe,cloudy,angry,reading,slept early
+2025-09-14T10:11:32.666282,cafe,sunny,angry,scrolling social media,drank coffee
+2025-09-14T15:35:32.666282,cafe,cold,sad,cooking,skipped dinner
+2025-09-15T03:03:32.666282,home,sunny,angry,watching TV,ate junk food
+2025-09-15T11:37:32.666282,cafe,hot,calm,gaming,worked overtime
+2025-09-15T22:57:32.666282,commute,cloudy,happy,watching TV,ate junk food
+2025-09-16T15:18:32.666282,cafe,rainy,calm,meeting friends,worked overtime
+2025-09-17T13:22:32.666282,office,cold,sad,working,binged Netflix
+2025-09-18T11:19:32.666282,gym,cold,happy,gaming,meditated
+2025-09-19T11:19:32.666282,gym,cloudy,calm,watching TV,went for a run
+2025-09-19T16:30:32.666282,home,hot,sad,cooking,drank water
+2025-09-20T09:04:32.666282,office,rainy,anxious,watching TV,binged Netflix
+2025-09-20T18:42:32.666282,office,hot,anxious,scrolling social media,went for a run
+2025-09-20T23:59:32.666282,commute,cold,sad,gaming,went for a run
+2025-09-21T23:59:32.666282,commute,hot,sad,watching TV,binged Netflix
+2025-09-22T18:22:32.666282,commute,hot,happy,cooking,called a friend
+2025-09-23T16:05:32.666282,office,sunny,tired,meeting friends,drank water
+2025-09-23T20:11:32.666282,commute,rainy,calm,watching TV,ate junk food
+2025-09-24T14:01:32.666282,home,cloudy,anxious,cooking,meditated
+2025-09-25T09:05:32.666282,home,cold,angry,working,drank water
+2025-09-26T00:11:32.666282,cafe,hot,calm,working,skipped dinner
+2025-09-26T17:05:32.666282,cafe,cloudy,happy,gaming,binged Netflix
+2025-09-27T16:46:32.666282,office,cloudy,sad,watching TV,drank water
+2025-09-28T13:18:32.666282,office,hot,anxious,working,meditated
+2025-09-29T11:42:32.666282,cafe,cold,calm,working,binged Netflix
+2025-09-29T16:23:32.666282,office,stormy,tired,reading,skipped dinner
+2025-09-29T20:53:32.666282,cafe,cold,angry,working,slept early
+2025-09-30T08:49:32.666282,commute,stormy,angry,watching TV,drank water
+2025-09-30T09:29:32.666282,cafe,stormy,anxious,working,skipped dinner
+2025-09-30T20:31:32.666282,cafe,sunny,tired,gaming,meditated
+2025-10-01T05:28:32.666282,gym,cold,tired,cooking,went for a run
+2025-10-01T19:10:32.666282,cafe,cloudy,anxious,meeting friends,skipped dinner
+2025-10-02T02:32:32.666282,home,cloudy,angry,watching TV,called a friend
+2025-10-02T08:47:32.666282,cafe,stormy,sad,watching TV,meditated
+2025-10-02T16:54:32.666282,gym,hot,calm,gaming,worked overtime
+2025-10-03T04:23:32.666282,office,cold,happy,watching TV,meditated
+2025-10-03T09:33:32.666282,home,cold,tired,gaming,drank water
+2025-10-04T05:13:32.666282,office,rainy,calm,scrolling social media,ate junk food
+2025-10-04T12:01:32.666282,home,hot,angry,reading,went for a run
+2025-10-05T04:05:32.666282,commute,hot,angry,watching TV,drank water
+2025-10-05T06:22:32.666282,home,sunny,anxious,reading,meditated
+2025-10-06T03:02:32.666282,cafe,hot,sad,watching TV,skipped dinner
+2025-10-06T16:46:32.666282,cafe,rainy,sad,watching TV,slept early
+2025-10-07T09:34:32.666282,office,stormy,angry,scrolling social media,slept early
+2025-10-07T20:34:32.666282,cafe,cloudy,angry,cooking,binged Netflix
+2025-10-08T12:33:32.666282,cafe,cold,anxious,gaming,worked overtime
+2025-10-09T05:44:32.666282,cafe,rainy,happy,working,drank water
+2025-10-10T03:52:32.666282,office,stormy,angry,watching TV,slept early
+2025-10-10T11:09:32.666282,cafe,stormy,sad,meeting friends,meditated
+2025-10-11T07:18:32.666282,commute,sunny,angry,scrolling social media,skipped dinner
+2025-10-12T05:34:32.666282,home,rainy,happy,scrolling social media,worked overtime
+2025-10-13T05:28:32.666282,cafe,stormy,happy,reading,skipped dinner
+2025-10-13T06:45:32.666282,gym,stormy,angry,cooking,ate junk food
+2025-10-14T04:33:32.666282,home,cloudy,anxious,watching TV,skipped dinner
+2025-10-14T12:48:32.666282,gym,sunny,calm,watching TV,went for a run
+2025-10-15T09:55:32.666282,cafe,hot,calm,meeting friends,drank coffee
+2025-10-15T13:33:32.666282,gym,stormy,calm,watching TV,drank water
+2025-10-16T02:32:32.666282,office,rainy,anxious,scrolling social media,binged Netflix
+2025-10-16T20:11:32.666282,office,sunny,angry,meeting friends,skipped dinner
+2025-08-11T11:36:24.885194,"Dubai, UAE",Hot,Stressed,Working on a project,Nail biting

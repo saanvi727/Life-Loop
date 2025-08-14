@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Life Loop - Habit Logger</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1>Life Loop - Log Your Context</h1>
+  <form action="/log" method="post">
+    <label>Location:</label><input type="text" name="location"><br>
+    <label>Weather:</label><input type="text" name="weather"><br>
+    <label>Mood:</label><input type="text" name="mood"><br>
+    <label>Activity:</label><input type="text" name="activity"><br>
+    <label>Habit Triggered:</label><input type="text" name="habit"><br>
+    <button type="submit">Log Entry</button>
+    <p><a href="/simulate">Go to Habit Simulation</a></p>
+  </form>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Life Loop - Habit Simulator</title>
+</head>
+<body>
+  <h1>Predict Habit from Scenario</h1>
+  <form action="/simulate" method="post">
+    <label>Location:</label><input name="location" required><br>
+    <label>Weather:</label><input name="weather" required><br>
+    <label>Mood:</label><input name="mood" required><br>
+    <label>Activity:</label><input name="activity" required><br>
+    <button type="submit">Simulate</button>
+  </form>
+
+  {% if predictions %}
+    <h2>Predicted Habits:</h2>
+    <ul>
+      {% for habit, prob in predictions %}
+        <li><strong>{{ habit }}</strong>: {{ "%.2f"|format(prob * 100) }}%</li>
+      {% endfor %}
+    </ul>
+    <h3>Based on scenario:</h3>
+    <pre>{{ context }}</pre>
+  {% endif %}
+</body>
+</html>
